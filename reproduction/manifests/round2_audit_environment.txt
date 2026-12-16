@@ -1,0 +1,5 @@
+Python 3.12.16
+pandas 2.2.3
+SciPy 1.17.0
+scikit-learn 1.8.0
+No random seeds required by the exact expectations or the fixed score calculations.
