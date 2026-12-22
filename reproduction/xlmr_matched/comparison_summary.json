@@ -1,0 +1,80 @@
+{
+  "protocol": {
+    "inputs": {
+      "STAGE2_INTERNAL_LOCKED_RAW.csv": "21a8ab73397968b7ddb54fb3cf7bf04ae3ee393747f2361f566daf987366a195",
+      "V2_STAGE2_GROUPED_PREDICTIONS.csv": "5c0551469decff06876f97353e86c43208323fcf599c1b610899a503c9634baf",
+      "V2_STAGE2_GROUPED_FOLD_ASSIGNMENTS.csv": "5d3f6416fe63a865352a141a10394732373067a68dc196b444694e8976e4c8d7"
+    },
+    "model_sha256": "6fd4797bc397c3b8b55d6bb5740366b57e6a3ce91c04c77f22aafc0c128e6feb",
+    "mode": "bilingual",
+    "torch": "2.6.0+cu124",
+    "seed": 20261024,
+    "batch_size": 8,
+    "max_epochs": 5,
+    "english_zip_sha256": "4d6aa370cedeeb750de24e6981c9b1321b9cd3c4cd769f31d5ad82ebb4bb2b23"
+  },
+  "lemma": {
+    "mean_fold_auc": 0.9021032103473345,
+    "mean_fold_ap": 0.7429455973945981,
+    "mixed_pooled_auc": 0.8507476171116231,
+    "equal_chapter_auc": 0.9122356457954285
+  },
+  "xlmr": {
+    "mean_fold_auc": 0.8380075815546585,
+    "mean_fold_ap": 0.662811799161773,
+    "mixed_pooled_auc": 0.762208067940552,
+    "equal_chapter_auc": 0.9063311688311688
+  },
+  "delta_xlmr_minus_lemma": {
+    "mean_fold_auc": -0.06409562879267605,
+    "mean_fold_ap": -0.08013379823282507,
+    "mixed_pooled_auc": -0.0885395491710711,
+    "equal_chapter_auc": -0.005904476964259664
+  },
+  "by_outer_fold": [
+    {
+      "fold": 0,
+      "epochs": 1,
+      "lemma_auc": 0.9516594516594516,
+      "xlmr_auc": 0.9455266955266955,
+      "lemma_ap": 0.8096772983888776,
+      "xlmr_ap": 0.6937725496014419
+    },
+    {
+      "fold": 1,
+      "epochs": 3,
+      "lemma_auc": 0.9331955922865014,
+      "xlmr_auc": 0.8894628099173555,
+      "lemma_ap": 0.854960401651743,
+      "xlmr_ap": 0.8645681449169615
+    },
+    {
+      "fold": 2,
+      "epochs": 1,
+      "lemma_auc": 0.9383294301327088,
+      "xlmr_auc": 0.8352849336455894,
+      "lemma_ap": 0.7306883358050227,
+      "xlmr_ap": 0.5542287345506741
+    },
+    {
+      "fold": 3,
+      "epochs": 5,
+      "lemma_auc": 0.7762738853503184,
+      "xlmr_auc": 0.7346072186836519,
+      "lemma_ap": 0.5520434098712722,
+      "xlmr_ap": 0.5277609575205763
+    },
+    {
+      "fold": 4,
+      "epochs": 2,
+      "lemma_auc": 0.9110576923076923,
+      "xlmr_auc": 0.78515625,
+      "lemma_ap": 0.767358541256075,
+      "xlmr_ap": 0.6737286092192106
+    }
+  ],
+  "equal_chapter_auc_delta_bootstrap_ci_exploratory": [
+    -0.07298661596555618,
+    0.051428229957441896
+  ]
+}

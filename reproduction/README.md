@@ -12,6 +12,7 @@ Research scripts and reproducibility checks accompanying the MSc thesis by Sapir
 | `evidence/NICO_ANCIENT_GREEK_SEMANTIC_EXPERIMENT_20261029/` | Greek semantic retrieval runner and original run instructions |
 | `pilot/`, `pilot_uh/` | Lexical reference-text pilots |
 | `checks/` | Independent recalculation of saved-score metrics, chapter and length checks, and the BookMean order |
+| [xlmr_matched/](xlmr_matched/) | Supplementary XLM-R comparison on the §6.1 folds, original training runner and aggregate results |
 
 ## Inputs and running
 

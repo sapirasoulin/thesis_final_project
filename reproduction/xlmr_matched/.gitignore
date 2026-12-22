@@ -1,0 +1,11 @@
+__pycache__/
+locked/
+matched-results/
+matched-bilingual-*/
+matched-greek-only-*/
+comparison_oof_private.csv
+fold_*.json
+*.csv
+*.xlsx
+*.zip
+*.safetensors
